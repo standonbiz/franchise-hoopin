@@ -1,0 +1,277 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1050" height="900" viewBox="0 0 1050 900">
+<rect width="100%" height="100%" fill="#1b2130"/>
+<g transform="translate(75 190)"><g stroke-linecap="round" stroke-linejoin="round">
+  <g id="legs" fill="none" stroke="#8d5a3b" stroke-width="8.8"><path d="M-6 -50 L-6.8 -31 L-7.6 -3"/><path d="M6 -50 L6.8 -31 L7.6 -3"/></g>
+  <g id="shoes" fill="#f5f5f5"><ellipse cx="-7.6" cy="-2.4" rx="6.8" ry="4"/><ellipse cx="7.6" cy="-2.4" rx="6.8" ry="4"/></g>
+  <rect id="shorts" x="-13.2" y="-66" width="26.4" height="25" rx="4" fill="rgb(25,89,188)"/>
+  <g id="arms" fill="none" stroke="#8d5a3b" stroke-width="7.2"><path d="M-16 -104 L-22.5 -85 L-21 -66"/><path d="M16 -104 L22.5 -85 L21 -66"/></g>
+  <path id="jersey" d="M-17 -109 L17 -109 L13.2 -62 L-13.2 -62 Z" fill="#1f6feb" stroke="#ffd23f" stroke-width="2.4"/>
+  <text id="number" x="0" y="-83.5" fill="#ffd23f" font-family="Arial, sans-serif" font-weight="bold" font-size="25" text-anchor="middle" dominant-baseline="central">3</text>
+  <circle id="head" cx="0" cy="-123" r="10" fill="#8d5a3b"/>
+  <g id="hair" fill="rgba(20,14,10,0.85)"><path d="M-10 -124.6 A10 10 0 0 1 10 -124.6 Z"/></g>
+</g><text y="26" fill="#cfd6e4" font-family="Arial, sans-serif" font-size="13" text-anchor="middle">run_0</text></g>
+<g transform="translate(225 190)"><g stroke-linecap="round" stroke-linejoin="round">
+  <g id="legs" fill="none" stroke="#8d5a3b" stroke-width="8.8"><path d="M-6 -50 L-6.8 -31 L-7.6 -3"/><path d="M6 -50 L6.8 -40.55 L7.6 -13.61"/></g>
+  <g id="shoes" fill="#f5f5f5"><ellipse cx="-7.6" cy="-2.4" rx="6.8" ry="4"/><ellipse cx="7.6" cy="-13.01" rx="6.8" ry="4"/></g>
+  <rect id="shorts" x="-13.2" y="-66" width="26.4" height="25" rx="4" fill="rgb(25,89,188)"/>
+  <g id="arms" fill="none" stroke="#8d5a3b" stroke-width="7.2"><path d="M-16 -104 L-22.5 -87.12 L-21 -70.24"/><path d="M16 -104 L22.5 -87.12 L21 -70.24"/></g>
+  <path id="jersey" d="M-17 -109 L17 -109 L13.2 -62 L-13.2 -62 Z" fill="#1f6feb" stroke="#ffd23f" stroke-width="2.4"/>
+  <text id="number" x="0" y="-83.5" fill="#ffd23f" font-family="Arial, sans-serif" font-weight="bold" font-size="25" text-anchor="middle" dominant-baseline="central">3</text>
+  <circle id="head" cx="0" cy="-123" r="10" fill="#8d5a3b"/>
+  <g id="hair" fill="rgba(20,14,10,0.85)"><path d="M-10 -124.6 A10 10 0 0 1 10 -124.6 Z"/></g>
+</g><text y="26" fill="#cfd6e4" font-family="Arial, sans-serif" font-size="13" text-anchor="middle">run_1</text></g>
+<g transform="translate(375 190)"><g stroke-linecap="round" stroke-linejoin="round">
+  <g id="legs" fill="none" stroke="#8d5a3b" stroke-width="8.8"><path d="M-6 -50 L-6.8 -31 L-7.6 -3"/><path d="M6 -50 L6.8 -44.5 L7.6 -18"/></g>
+  <g id="shoes" fill="#f5f5f5"><ellipse cx="-7.6" cy="-2.4" rx="6.8" ry="4"/><ellipse cx="7.6" cy="-17.4" rx="6.8" ry="4"/></g>
+  <rect id="shorts" x="-13.2" y="-66" width="26.4" height="25" rx="4" fill="rgb(25,89,188)"/>
+  <g id="arms" fill="none" stroke="#8d5a3b" stroke-width="7.2"><path d="M-16 -104 L-22.5 -88 L-21 -72"/><path d="M16 -104 L22.5 -88 L21 -72"/></g>
+  <path id="jersey" d="M-17 -109 L17 -109 L13.2 -62 L-13.2 -62 Z" fill="#1f6feb" stroke="#ffd23f" stroke-width="2.4"/>
+  <text id="number" x="0" y="-83.5" fill="#ffd23f" font-family="Arial, sans-serif" font-weight="bold" font-size="25" text-anchor="middle" dominant-baseline="central">3</text>
+  <circle id="head" cx="0" cy="-123" r="10" fill="#8d5a3b"/>
+  <g id="hair" fill="rgba(20,14,10,0.85)"><path d="M-10 -124.6 A10 10 0 0 1 10 -124.6 Z"/></g>
+</g><text y="26" fill="#cfd6e4" font-family="Arial, sans-serif" font-size="13" text-anchor="middle">run_2</text></g>
+<g transform="translate(525 190)"><g stroke-linecap="round" stroke-linejoin="round">
+  <g id="legs" fill="none" stroke="#8d5a3b" stroke-width="8.8"><path d="M-6 -50 L-6.8 -31 L-7.6 -3"/><path d="M6 -50 L6.8 -40.55 L7.6 -13.61"/></g>
+  <g id="shoes" fill="#f5f5f5"><ellipse cx="-7.6" cy="-2.4" rx="6.8" ry="4"/><ellipse cx="7.6" cy="-13.01" rx="6.8" ry="4"/></g>
+  <rect id="shorts" x="-13.2" y="-66" width="26.4" height="25" rx="4" fill="rgb(25,89,188)"/>
+  <g id="arms" fill="none" stroke="#8d5a3b" stroke-width="7.2"><path d="M-16 -104 L-22.5 -87.12 L-21 -70.24"/><path d="M16 -104 L22.5 -87.12 L21 -70.24"/></g>
+  <path id="jersey" d="M-17 -109 L17 -109 L13.2 -62 L-13.2 -62 Z" fill="#1f6feb" stroke="#ffd23f" stroke-width="2.4"/>
+  <text id="number" x="0" y="-83.5" fill="#ffd23f" font-family="Arial, sans-serif" font-weight="bold" font-size="25" text-anchor="middle" dominant-baseline="central">3</text>
+  <circle id="head" cx="0" cy="-123" r="10" fill="#8d5a3b"/>
+  <g id="hair" fill="rgba(20,14,10,0.85)"><path d="M-10 -124.6 A10 10 0 0 1 10 -124.6 Z"/></g>
+</g><text y="26" fill="#cfd6e4" font-family="Arial, sans-serif" font-size="13" text-anchor="middle">run_3</text></g>
+<g transform="translate(675 190)"><g stroke-linecap="round" stroke-linejoin="round">
+  <g id="legs" fill="none" stroke="#8d5a3b" stroke-width="8.8"><path d="M-6 -50 L-6.8 -31 L-7.6 -3"/><path d="M6 -50 L6.8 -31 L7.6 -3"/></g>
+  <g id="shoes" fill="#f5f5f5"><ellipse cx="-7.6" cy="-2.4" rx="6.8" ry="4"/><ellipse cx="7.6" cy="-2.4" rx="6.8" ry="4"/></g>
+  <rect id="shorts" x="-13.2" y="-66" width="26.4" height="25" rx="4" fill="rgb(25,89,188)"/>
+  <g id="arms" fill="none" stroke="#8d5a3b" stroke-width="7.2"><path d="M-16 -104 L-22.5 -85 L-21 -66"/><path d="M16 -104 L22.5 -85 L21 -66"/></g>
+  <path id="jersey" d="M-17 -109 L17 -109 L13.2 -62 L-13.2 -62 Z" fill="#1f6feb" stroke="#ffd23f" stroke-width="2.4"/>
+  <text id="number" x="0" y="-83.5" fill="#ffd23f" font-family="Arial, sans-serif" font-weight="bold" font-size="25" text-anchor="middle" dominant-baseline="central">3</text>
+  <circle id="head" cx="0" cy="-123" r="10" fill="#8d5a3b"/>
+  <g id="hair" fill="rgba(20,14,10,0.85)"><path d="M-10 -124.6 A10 10 0 0 1 10 -124.6 Z"/></g>
+</g><text y="26" fill="#cfd6e4" font-family="Arial, sans-serif" font-size="13" text-anchor="middle">run_4</text></g>
+<g transform="translate(825 190)"><g stroke-linecap="round" stroke-linejoin="round">
+  <g id="legs" fill="none" stroke="#8d5a3b" stroke-width="8.8"><path d="M-6 -50 L-6.8 -40.55 L-7.6 -13.61"/><path d="M6 -50 L6.8 -31 L7.6 -3"/></g>
+  <g id="shoes" fill="#f5f5f5"><ellipse cx="-7.6" cy="-13.01" rx="6.8" ry="4"/><ellipse cx="7.6" cy="-2.4" rx="6.8" ry="4"/></g>
+  <rect id="shorts" x="-13.2" y="-66" width="26.4" height="25" rx="4" fill="rgb(25,89,188)"/>
+  <g id="arms" fill="none" stroke="#8d5a3b" stroke-width="7.2"><path d="M-16 -104 L-22.5 -87.12 L-21 -70.24"/><path d="M16 -104 L22.5 -87.12 L21 -70.24"/></g>
+  <path id="jersey" d="M-17 -109 L17 -109 L13.2 -62 L-13.2 -62 Z" fill="#1f6feb" stroke="#ffd23f" stroke-width="2.4"/>
+  <text id="number" x="0" y="-83.5" fill="#ffd23f" font-family="Arial, sans-serif" font-weight="bold" font-size="25" text-anchor="middle" dominant-baseline="central">3</text>
+  <circle id="head" cx="0" cy="-123" r="10" fill="#8d5a3b"/>
+  <g id="hair" fill="rgba(20,14,10,0.85)"><path d="M-10 -124.6 A10 10 0 0 1 10 -124.6 Z"/></g>
+</g><text y="26" fill="#cfd6e4" font-family="Arial, sans-serif" font-size="13" text-anchor="middle">run_5</text></g>
+<g transform="translate(975 190)"><g stroke-linecap="round" stroke-linejoin="round">
+  <g id="legs" fill="none" stroke="#8d5a3b" stroke-width="8.8"><path d="M-6 -50 L-6.8 -44.5 L-7.6 -18"/><path d="M6 -50 L6.8 -31 L7.6 -3"/></g>
+  <g id="shoes" fill="#f5f5f5"><ellipse cx="-7.6" cy="-17.4" rx="6.8" ry="4"/><ellipse cx="7.6" cy="-2.4" rx="6.8" ry="4"/></g>
+  <rect id="shorts" x="-13.2" y="-66" width="26.4" height="25" rx="4" fill="rgb(25,89,188)"/>
+  <g id="arms" fill="none" stroke="#8d5a3b" stroke-width="7.2"><path d="M-16 -104 L-22.5 -88 L-21 -72"/><path d="M16 -104 L22.5 -88 L21 -72"/></g>
+  <path id="jersey" d="M-17 -109 L17 -109 L13.2 -62 L-13.2 -62 Z" fill="#1f6feb" stroke="#ffd23f" stroke-width="2.4"/>
+  <text id="number" x="0" y="-83.5" fill="#ffd23f" font-family="Arial, sans-serif" font-weight="bold" font-size="25" text-anchor="middle" dominant-baseline="central">3</text>
+  <circle id="head" cx="0" cy="-123" r="10" fill="#8d5a3b"/>
+  <g id="hair" fill="rgba(20,14,10,0.85)"><path d="M-10 -124.6 A10 10 0 0 1 10 -124.6 Z"/></g>
+</g><text y="26" fill="#cfd6e4" font-family="Arial, sans-serif" font-size="13" text-anchor="middle">run_6</text></g>
+<g transform="translate(75 415)"><g stroke-linecap="round" stroke-linejoin="round">
+  <g id="legs" fill="none" stroke="#8d5a3b" stroke-width="8.8"><path d="M-6 -50 L-6.8 -40.55 L-7.6 -13.61"/><path d="M6 -50 L6.8 -31 L7.6 -3"/></g>
+  <g id="shoes" fill="#f5f5f5"><ellipse cx="-7.6" cy="-13.01" rx="6.8" ry="4"/><ellipse cx="7.6" cy="-2.4" rx="6.8" ry="4"/></g>
+  <rect id="shorts" x="-13.2" y="-66" width="26.4" height="25" rx="4" fill="rgb(25,89,188)"/>
+  <g id="arms" fill="none" stroke="#8d5a3b" stroke-width="7.2"><path d="M-16 -104 L-22.5 -87.12 L-21 -70.24"/><path d="M16 -104 L22.5 -87.12 L21 -70.24"/></g>
+  <path id="jersey" d="M-17 -109 L17 -109 L13.2 -62 L-13.2 -62 Z" fill="#1f6feb" stroke="#ffd23f" stroke-width="2.4"/>
+  <text id="number" x="0" y="-83.5" fill="#ffd23f" font-family="Arial, sans-serif" font-weight="bold" font-size="25" text-anchor="middle" dominant-baseline="central">3</text>
+  <circle id="head" cx="0" cy="-123" r="10" fill="#8d5a3b"/>
+  <g id="hair" fill="rgba(20,14,10,0.85)"><path d="M-10 -124.6 A10 10 0 0 1 10 -124.6 Z"/></g>
+</g><text y="26" fill="#cfd6e4" font-family="Arial, sans-serif" font-size="13" text-anchor="middle">run_7</text></g>
+<g transform="translate(225 415)"><g stroke-linecap="round" stroke-linejoin="round">
+  <g id="legs" fill="none" stroke="#8d5a3b" stroke-width="8.8"><path d="M-6 -50 L-6.8 -31 L-7.6 -3"/><path d="M6 -50 L6.8 -31 L7.6 -3"/></g>
+  <g id="shoes" fill="#f5f5f5"><ellipse cx="-7.6" cy="-2.4" rx="6.8" ry="4"/><ellipse cx="7.6" cy="-2.4" rx="6.8" ry="4"/></g>
+  <rect id="shorts" x="-13.2" y="-66" width="26.4" height="25" rx="4" fill="rgb(25,89,188)"/>
+  <g id="arms" fill="none" stroke="#8d5a3b" stroke-width="7.2"><path d="M-16 -104 L-22.5 -85 L-21 -66"/><path d="M16 -104 L25 -87 L26 -70"/></g>
+  <path id="jersey" d="M-17 -109 L17 -109 L13.2 -62 L-13.2 -62 Z" fill="#1f6feb" stroke="#ffd23f" stroke-width="2.4"/>
+  <text id="number" x="0" y="-83.5" fill="#ffd23f" font-family="Arial, sans-serif" font-weight="bold" font-size="25" text-anchor="middle" dominant-baseline="central">3</text>
+  <circle id="head" cx="0" cy="-123" r="10" fill="#8d5a3b"/>
+  <g id="hair" fill="rgba(20,14,10,0.85)"><path d="M-10 -124.6 A10 10 0 0 1 10 -124.6 Z"/></g>
+</g><text y="26" fill="#cfd6e4" font-family="Arial, sans-serif" font-size="13" text-anchor="middle">dribble_0</text></g>
+<g transform="translate(375 415)"><g stroke-linecap="round" stroke-linejoin="round">
+  <g id="legs" fill="none" stroke="#8d5a3b" stroke-width="8.8"><path d="M-6 -50 L-6.8 -31 L-7.6 -3"/><path d="M6 -50 L6.8 -40.55 L7.6 -13.61"/></g>
+  <g id="shoes" fill="#f5f5f5"><ellipse cx="-7.6" cy="-2.4" rx="6.8" ry="4"/><ellipse cx="7.6" cy="-13.01" rx="6.8" ry="4"/></g>
+  <rect id="shorts" x="-13.2" y="-66" width="26.4" height="25" rx="4" fill="rgb(25,89,188)"/>
+  <g id="arms" fill="none" stroke="#8d5a3b" stroke-width="7.2"><path d="M-16 -104 L-22.5 -87.12 L-21 -70.24"/><path d="M16 -104 L25 -87 L26 -70"/></g>
+  <path id="jersey" d="M-17 -109 L17 -109 L13.2 -62 L-13.2 -62 Z" fill="#1f6feb" stroke="#ffd23f" stroke-width="2.4"/>
+  <text id="number" x="0" y="-83.5" fill="#ffd23f" font-family="Arial, sans-serif" font-weight="bold" font-size="25" text-anchor="middle" dominant-baseline="central">3</text>
+  <circle id="head" cx="0" cy="-123" r="10" fill="#8d5a3b"/>
+  <g id="hair" fill="rgba(20,14,10,0.85)"><path d="M-10 -124.6 A10 10 0 0 1 10 -124.6 Z"/></g>
+</g><text y="26" fill="#cfd6e4" font-family="Arial, sans-serif" font-size="13" text-anchor="middle">dribble_1</text></g>
+<g transform="translate(525 415)"><g stroke-linecap="round" stroke-linejoin="round">
+  <g id="legs" fill="none" stroke="#8d5a3b" stroke-width="8.8"><path d="M-6 -50 L-6.8 -31 L-7.6 -3"/><path d="M6 -50 L6.8 -44.5 L7.6 -18"/></g>
+  <g id="shoes" fill="#f5f5f5"><ellipse cx="-7.6" cy="-2.4" rx="6.8" ry="4"/><ellipse cx="7.6" cy="-17.4" rx="6.8" ry="4"/></g>
+  <rect id="shorts" x="-13.2" y="-66" width="26.4" height="25" rx="4" fill="rgb(25,89,188)"/>
+  <g id="arms" fill="none" stroke="#8d5a3b" stroke-width="7.2"><path d="M-16 -104 L-22.5 -88 L-21 -72"/><path d="M16 -104 L25 -87 L26 -70"/></g>
+  <path id="jersey" d="M-17 -109 L17 -109 L13.2 -62 L-13.2 -62 Z" fill="#1f6feb" stroke="#ffd23f" stroke-width="2.4"/>
+  <text id="number" x="0" y="-83.5" fill="#ffd23f" font-family="Arial, sans-serif" font-weight="bold" font-size="25" text-anchor="middle" dominant-baseline="central">3</text>
+  <circle id="head" cx="0" cy="-123" r="10" fill="#8d5a3b"/>
+  <g id="hair" fill="rgba(20,14,10,0.85)"><path d="M-10 -124.6 A10 10 0 0 1 10 -124.6 Z"/></g>
+</g><text y="26" fill="#cfd6e4" font-family="Arial, sans-serif" font-size="13" text-anchor="middle">dribble_2</text></g>
+<g transform="translate(675 415)"><g stroke-linecap="round" stroke-linejoin="round">
+  <g id="legs" fill="none" stroke="#8d5a3b" stroke-width="8.8"><path d="M-6 -50 L-6.8 -31 L-7.6 -3"/><path d="M6 -50 L6.8 -40.55 L7.6 -13.61"/></g>
+  <g id="shoes" fill="#f5f5f5"><ellipse cx="-7.6" cy="-2.4" rx="6.8" ry="4"/><ellipse cx="7.6" cy="-13.01" rx="6.8" ry="4"/></g>
+  <rect id="shorts" x="-13.2" y="-66" width="26.4" height="25" rx="4" fill="rgb(25,89,188)"/>
+  <g id="arms" fill="none" stroke="#8d5a3b" stroke-width="7.2"><path d="M-16 -104 L-22.5 -87.12 L-21 -70.24"/><path d="M16 -104 L25 -87 L26 -70"/></g>
+  <path id="jersey" d="M-17 -109 L17 -109 L13.2 -62 L-13.2 -62 Z" fill="#1f6feb" stroke="#ffd23f" stroke-width="2.4"/>
+  <text id="number" x="0" y="-83.5" fill="#ffd23f" font-family="Arial, sans-serif" font-weight="bold" font-size="25" text-anchor="middle" dominant-baseline="central">3</text>
+  <circle id="head" cx="0" cy="-123" r="10" fill="#8d5a3b"/>
+  <g id="hair" fill="rgba(20,14,10,0.85)"><path d="M-10 -124.6 A10 10 0 0 1 10 -124.6 Z"/></g>
+</g><text y="26" fill="#cfd6e4" font-family="Arial, sans-serif" font-size="13" text-anchor="middle">dribble_3</text></g>
+<g transform="translate(825 415)"><g stroke-linecap="round" stroke-linejoin="round">
+  <g id="legs" fill="none" stroke="#8d5a3b" stroke-width="8.8"><path d="M-6 -50 L-6.8 -31 L-7.6 -3"/><path d="M6 -50 L6.8 -31 L7.6 -3"/></g>
+  <g id="shoes" fill="#f5f5f5"><ellipse cx="-7.6" cy="-2.4" rx="6.8" ry="4"/><ellipse cx="7.6" cy="-2.4" rx="6.8" ry="4"/></g>
+  <rect id="shorts" x="-13.2" y="-66" width="26.4" height="25" rx="4" fill="rgb(25,89,188)"/>
+  <g id="arms" fill="none" stroke="#8d5a3b" stroke-width="7.2"><path d="M-16 -104 L-22.5 -85 L-21 -66"/><path d="M16 -104 L25 -87 L26 -70"/></g>
+  <path id="jersey" d="M-17 -109 L17 -109 L13.2 -62 L-13.2 -62 Z" fill="#1f6feb" stroke="#ffd23f" stroke-width="2.4"/>
+  <text id="number" x="0" y="-83.5" fill="#ffd23f" font-family="Arial, sans-serif" font-weight="bold" font-size="25" text-anchor="middle" dominant-baseline="central">3</text>
+  <circle id="head" cx="0" cy="-123" r="10" fill="#8d5a3b"/>
+  <g id="hair" fill="rgba(20,14,10,0.85)"><path d="M-10 -124.6 A10 10 0 0 1 10 -124.6 Z"/></g>
+</g><text y="26" fill="#cfd6e4" font-family="Arial, sans-serif" font-size="13" text-anchor="middle">dribble_4</text></g>
+<g transform="translate(975 415)"><g stroke-linecap="round" stroke-linejoin="round">
+  <g id="legs" fill="none" stroke="#8d5a3b" stroke-width="8.8"><path d="M-6 -50 L-6.8 -40.55 L-7.6 -13.61"/><path d="M6 -50 L6.8 -31 L7.6 -3"/></g>
+  <g id="shoes" fill="#f5f5f5"><ellipse cx="-7.6" cy="-13.01" rx="6.8" ry="4"/><ellipse cx="7.6" cy="-2.4" rx="6.8" ry="4"/></g>
+  <rect id="shorts" x="-13.2" y="-66" width="26.4" height="25" rx="4" fill="rgb(25,89,188)"/>
+  <g id="arms" fill="none" stroke="#8d5a3b" stroke-width="7.2"><path d="M-16 -104 L-22.5 -87.12 L-21 -70.24"/><path d="M16 -104 L25 -87 L26 -70"/></g>
+  <path id="jersey" d="M-17 -109 L17 -109 L13.2 -62 L-13.2 -62 Z" fill="#1f6feb" stroke="#ffd23f" stroke-width="2.4"/>
+  <text id="number" x="0" y="-83.5" fill="#ffd23f" font-family="Arial, sans-serif" font-weight="bold" font-size="25" text-anchor="middle" dominant-baseline="central">3</text>
+  <circle id="head" cx="0" cy="-123" r="10" fill="#8d5a3b"/>
+  <g id="hair" fill="rgba(20,14,10,0.85)"><path d="M-10 -124.6 A10 10 0 0 1 10 -124.6 Z"/></g>
+</g><text y="26" fill="#cfd6e4" font-family="Arial, sans-serif" font-size="13" text-anchor="middle">dribble_5</text></g>
+<g transform="translate(75 640)"><g stroke-linecap="round" stroke-linejoin="round">
+  <g id="legs" fill="none" stroke="#8d5a3b" stroke-width="8.8"><path d="M-6 -50 L-6.8 -44.5 L-7.6 -18"/><path d="M6 -50 L6.8 -31 L7.6 -3"/></g>
+  <g id="shoes" fill="#f5f5f5"><ellipse cx="-7.6" cy="-17.4" rx="6.8" ry="4"/><ellipse cx="7.6" cy="-2.4" rx="6.8" ry="4"/></g>
+  <rect id="shorts" x="-13.2" y="-66" width="26.4" height="25" rx="4" fill="rgb(25,89,188)"/>
+  <g id="arms" fill="none" stroke="#8d5a3b" stroke-width="7.2"><path d="M-16 -104 L-22.5 -88 L-21 -72"/><path d="M16 -104 L25 -87 L26 -70"/></g>
+  <path id="jersey" d="M-17 -109 L17 -109 L13.2 -62 L-13.2 -62 Z" fill="#1f6feb" stroke="#ffd23f" stroke-width="2.4"/>
+  <text id="number" x="0" y="-83.5" fill="#ffd23f" font-family="Arial, sans-serif" font-weight="bold" font-size="25" text-anchor="middle" dominant-baseline="central">3</text>
+  <circle id="head" cx="0" cy="-123" r="10" fill="#8d5a3b"/>
+  <g id="hair" fill="rgba(20,14,10,0.85)"><path d="M-10 -124.6 A10 10 0 0 1 10 -124.6 Z"/></g>
+</g><text y="26" fill="#cfd6e4" font-family="Arial, sans-serif" font-size="13" text-anchor="middle">dribble_6</text></g>
+<g transform="translate(225 640)"><g stroke-linecap="round" stroke-linejoin="round">
+  <g id="legs" fill="none" stroke="#8d5a3b" stroke-width="8.8"><path d="M-6 -50 L-6.8 -40.55 L-7.6 -13.61"/><path d="M6 -50 L6.8 -31 L7.6 -3"/></g>
+  <g id="shoes" fill="#f5f5f5"><ellipse cx="-7.6" cy="-13.01" rx="6.8" ry="4"/><ellipse cx="7.6" cy="-2.4" rx="6.8" ry="4"/></g>
+  <rect id="shorts" x="-13.2" y="-66" width="26.4" height="25" rx="4" fill="rgb(25,89,188)"/>
+  <g id="arms" fill="none" stroke="#8d5a3b" stroke-width="7.2"><path d="M-16 -104 L-22.5 -87.12 L-21 -70.24"/><path d="M16 -104 L25 -87 L26 -70"/></g>
+  <path id="jersey" d="M-17 -109 L17 -109 L13.2 -62 L-13.2 -62 Z" fill="#1f6feb" stroke="#ffd23f" stroke-width="2.4"/>
+  <text id="number" x="0" y="-83.5" fill="#ffd23f" font-family="Arial, sans-serif" font-weight="bold" font-size="25" text-anchor="middle" dominant-baseline="central">3</text>
+  <circle id="head" cx="0" cy="-123" r="10" fill="#8d5a3b"/>
+  <g id="hair" fill="rgba(20,14,10,0.85)"><path d="M-10 -124.6 A10 10 0 0 1 10 -124.6 Z"/></g>
+</g><text y="26" fill="#cfd6e4" font-family="Arial, sans-serif" font-size="13" text-anchor="middle">dribble_7</text></g>
+<g transform="translate(375 640)"><g stroke-linecap="round" stroke-linejoin="round">
+  <g id="legs" fill="none" stroke="#8d5a3b" stroke-width="8.8"><path d="M-6 -50 L-6.8 -31 L-7.6 -3"/><path d="M6 -50 L6.8 -31 L7.6 -3"/></g>
+  <g id="shoes" fill="#f5f5f5"><ellipse cx="-7.6" cy="-2.4" rx="6.8" ry="4"/><ellipse cx="7.6" cy="-2.4" rx="6.8" ry="4"/></g>
+  <rect id="shorts" x="-13.2" y="-66" width="26.4" height="25" rx="4" fill="rgb(25,89,188)"/>
+  <g id="arms" fill="none" stroke="#8d5a3b" stroke-width="7.2"><path d="M-16 -104 L-32 -98 L-40 -92"/><path d="M16 -104 L32 -98 L40 -92"/></g>
+  <path id="jersey" d="M-17 -109 L17 -109 L13.2 -62 L-13.2 -62 Z" fill="#1f6feb" stroke="#ffd23f" stroke-width="2.4"/>
+  <text id="number" x="0" y="-83.5" fill="#ffd23f" font-family="Arial, sans-serif" font-weight="bold" font-size="25" text-anchor="middle" dominant-baseline="central">3</text>
+  <circle id="head" cx="0" cy="-123" r="10" fill="#8d5a3b"/>
+  <g id="hair" fill="rgba(20,14,10,0.85)"><path d="M-10 -124.6 A10 10 0 0 1 10 -124.6 Z"/></g>
+</g><text y="26" fill="#cfd6e4" font-family="Arial, sans-serif" font-size="13" text-anchor="middle">defend</text></g>
+<g transform="translate(525 640)"><g stroke-linecap="round" stroke-linejoin="round">
+  <g id="legs" fill="none" stroke="#8d5a3b" stroke-width="8.8"><path d="M-6 -50 L-6.8 -33 L-7.6 -7"/><path d="M6 -50 L6.8 -37 L7.6 -15"/></g>
+  <g id="shoes" fill="#f5f5f5"><ellipse cx="-7.6" cy="-6.4" rx="6.8" ry="4"/><ellipse cx="7.6" cy="-14.4" rx="6.8" ry="4"/></g>
+  <rect id="shorts" x="-13.2" y="-66" width="26.4" height="25" rx="4" fill="rgb(25,89,188)"/>
+  <g id="arms" fill="none" stroke="#8d5a3b" stroke-width="7.2"><path d="M-16 -104 L-22.5 -85 L-21 -66"/><path d="M16 -104 L22.5 -85 L21 -66"/></g>
+  <path id="jersey" d="M-17 -109 L17 -109 L13.2 -62 L-13.2 -62 Z" fill="#1f6feb" stroke="#ffd23f" stroke-width="2.4"/>
+  <text id="number" x="0" y="-83.5" fill="#ffd23f" font-family="Arial, sans-serif" font-weight="bold" font-size="25" text-anchor="middle" dominant-baseline="central">3</text>
+  <circle id="head" cx="0" cy="-123" r="10" fill="#8d5a3b"/>
+  <g id="hair" fill="rgba(20,14,10,0.85)"><path d="M-10 -124.6 A10 10 0 0 1 10 -124.6 Z"/></g>
+</g><text y="26" fill="#cfd6e4" font-family="Arial, sans-serif" font-size="13" text-anchor="middle">air</text></g>
+<g transform="translate(675 640)"><g stroke-linecap="round" stroke-linejoin="round">
+  <g id="legs" fill="none" stroke="#8d5a3b" stroke-width="8.8"><path d="M-6 -50 L-6.8 -33 L-7.6 -7"/><path d="M6 -50 L6.8 -37 L7.6 -15"/></g>
+  <g id="shoes" fill="#f5f5f5"><ellipse cx="-7.6" cy="-6.4" rx="6.8" ry="4"/><ellipse cx="7.6" cy="-14.4" rx="6.8" ry="4"/></g>
+  <rect id="shorts" x="-13.2" y="-66" width="26.4" height="25" rx="4" fill="rgb(25,89,188)"/>
+  <g id="arms" fill="none" stroke="#8d5a3b" stroke-width="7.2"><path d="M-16 -104 L-16.5 -125.5 L-9 -147"/><path d="M16 -104 L16.5 -125.5 L9 -147"/></g>
+  <path id="jersey" d="M-17 -109 L17 -109 L13.2 -62 L-13.2 -62 Z" fill="#1f6feb" stroke="#ffd23f" stroke-width="2.4"/>
+  <text id="number" x="0" y="-83.5" fill="#ffd23f" font-family="Arial, sans-serif" font-weight="bold" font-size="25" text-anchor="middle" dominant-baseline="central">3</text>
+  <circle id="head" cx="0" cy="-123" r="10" fill="#8d5a3b"/>
+  <g id="hair" fill="rgba(20,14,10,0.85)"><path d="M-10 -124.6 A10 10 0 0 1 10 -124.6 Z"/></g>
+</g><text y="26" fill="#cfd6e4" font-family="Arial, sans-serif" font-size="13" text-anchor="middle">air_up</text></g>
+<g transform="translate(825 640)"><g stroke-linecap="round" stroke-linejoin="round">
+  <g id="legs" fill="none" stroke="#8d5a3b" stroke-width="8.8"><path d="M-6 -41.94 L-8.51 -26.97 L-11.02 -3"/><path d="M6 -41.94 L8.51 -26.97 L11.02 -3"/></g>
+  <g id="shoes" fill="#f5f5f5"><ellipse cx="-11.02" cy="-2.4" rx="6.8" ry="4"/><ellipse cx="11.02" cy="-2.4" rx="6.8" ry="4"/></g>
+  <rect id="shorts" x="-13.2" y="-57.94" width="26.4" height="25" rx="4" fill="rgb(25,89,188)"/>
+  <g id="arms" fill="none" stroke="#8d5a3b" stroke-width="7.2"><path d="M-16 -89.83 L-31 -82.83 L-38 -75.83"/><path d="M16 -89.83 L25 -72.83 L26 -55.83"/></g>
+  <path id="jersey" d="M-17 -94.83 L17 -94.83 L13.2 -53.94 L-13.2 -53.94 Z" fill="#1f6feb" stroke="#ffd23f" stroke-width="2.4"/>
+  <text id="number" x="0" y="-72.38" fill="#ffd23f" font-family="Arial, sans-serif" font-weight="bold" font-size="25" text-anchor="middle" dominant-baseline="central">3</text>
+  <circle id="head" cx="0" cy="-107.01" r="10" fill="#8d5a3b"/>
+  <g id="hair" fill="rgba(20,14,10,0.85)"><path d="M-9.51 -113.7 A10 10 0 0 1 9.51 -113.7 Z"/></g>
+  <g id="eyes" fill="#1a120c"><circle cx="-3.4" cy="-107.41" r="1.4"/><circle cx="3.4" cy="-107.41" r="1.4"/></g>
+</g><text y="26" fill="#cfd6e4" font-family="Arial, sans-serif" font-size="13" text-anchor="middle">backdown</text></g>
+<g transform="translate(975 640)"><g stroke-linecap="round" stroke-linejoin="round">
+  <g id="legs" fill="none" stroke="#8d5a3b" stroke-width="8.8"><path d="M-6 -46.9 L-6.8 -29.45 L-7.6 -3"/><path d="M6 -46.9 L6.8 -29.45 L7.6 -3"/></g>
+  <g id="shoes" fill="#f5f5f5"><ellipse cx="-7.6" cy="-2.4" rx="6.8" ry="4"/><ellipse cx="7.6" cy="-2.4" rx="6.8" ry="4"/></g>
+  <rect id="shorts" x="-13.2" y="-62.9" width="26.4" height="25" rx="4" fill="rgb(25,89,188)"/>
+  <g id="arms" fill="none" stroke="#8d5a3b" stroke-width="7.2"><path d="M-16 -98.55 L-16.5 -119.7 L-9 -140.85"/><path d="M16 -98.55 L16.5 -119.7 L9 -140.85"/></g>
+  <path id="jersey" d="M-17 -103.55 L17 -103.55 L13.2 -58.9 L-13.2 -58.9 Z" fill="#1f6feb" stroke="#ffd23f" stroke-width="2.4"/>
+  <text id="number" x="0" y="-79.22" fill="#ffd23f" font-family="Arial, sans-serif" font-weight="bold" font-size="25" text-anchor="middle" dominant-baseline="central">3</text>
+  <circle id="head" cx="0" cy="-116.85" r="10" fill="#8d5a3b"/>
+  <g id="hair" fill="rgba(20,14,10,0.85)"><path d="M-9.51 -123.54 A10 10 0 0 1 9.51 -123.54 Z"/></g>
+  <g id="eyes" fill="#1a120c"><circle cx="-3.4" cy="-117.25" r="1.4"/><circle cx="3.4" cy="-117.25" r="1.4"/></g>
+</g><text y="26" fill="#cfd6e4" font-family="Arial, sans-serif" font-size="13" text-anchor="middle">pump</text></g>
+<g transform="translate(75 865)"><g stroke-linecap="round" stroke-linejoin="round" transform="rotate(8.02)">
+  <g id="legs" fill="none" stroke="#8d5a3b" stroke-width="8.8"><path d="M-6 -40.08 L-10.98 -26.04 L-15.96 -3"/><path d="M6 -40.08 L10.98 -26.04 L15.96 -3"/></g>
+  <g id="shoes" fill="#f5f5f5"><ellipse cx="-15.96" cy="-2.4" rx="6.8" ry="4"/><ellipse cx="15.96" cy="-2.4" rx="6.8" ry="4"/></g>
+  <rect id="shorts" x="-13.2" y="-56.08" width="26.4" height="25" rx="4" fill="rgb(25,89,188)"/>
+  <g id="arms" fill="none" stroke="#8d5a3b" stroke-width="7.2"><path d="M-16 -86.56 L-22.5 -67.56 L-21 -48.56"/><path d="M16 -86.56 L25 -69.56 L26 -52.56"/></g>
+  <path id="jersey" d="M-17 -91.56 L17 -91.56 L13.2 -52.08 L-13.2 -52.08 Z" fill="#1f6feb" stroke="#ffd23f" stroke-width="2.4"/>
+  <text id="number" x="0" y="-69.82" fill="#ffd23f" font-family="Arial, sans-serif" font-weight="bold" font-size="25" text-anchor="middle" dominant-baseline="central">3</text>
+  <circle id="head" cx="0" cy="-103.32" r="10" fill="#8d5a3b"/>
+  <g id="hair" fill="rgba(20,14,10,0.85)"><path d="M-9.51 -110.01 A10 10 0 0 1 9.51 -110.01 Z"/></g>
+  <g id="eyes" fill="#1a120c"><circle cx="-3.4" cy="-103.72" r="1.4"/><circle cx="3.4" cy="-103.72" r="1.4"/></g>
+</g><text y="26" fill="#cfd6e4" font-family="Arial, sans-serif" font-size="13" text-anchor="middle">drop</text></g>
+<g transform="translate(225 865)"><g stroke-linecap="round" stroke-linejoin="round">
+  <g id="legs" fill="none" stroke="#8d5a3b" stroke-width="8.8"><path d="M-6 -38.84 L-10.22 -25.42 L-14.44 -3"/><path d="M6 -38.84 L10.22 -25.42 L14.44 -3"/></g>
+  <g id="shoes" fill="#f5f5f5"><ellipse cx="-14.44" cy="-2.4" rx="6.8" ry="4"/><ellipse cx="14.44" cy="-2.4" rx="6.8" ry="4"/></g>
+  <rect id="shorts" x="-13.2" y="-54.84" width="26.4" height="25" rx="4" fill="rgb(25,89,188)"/>
+  <g id="arms" fill="none" stroke="#8d5a3b" stroke-width="7.2"><path d="M-16 -84.38 L-22.5 -65.38 L-21 -46.38"/><path d="M16 -84.38 L25 -67.38 L26 -50.38"/></g>
+  <path id="jersey" d="M-17 -89.38 L17 -89.38 L13.2 -50.84 L-13.2 -50.84 Z" fill="#1f6feb" stroke="#ffd23f" stroke-width="2.4"/>
+  <text id="number" x="0" y="-68.11" fill="#ffd23f" font-family="Arial, sans-serif" font-weight="bold" font-size="25" text-anchor="middle" dominant-baseline="central">3</text>
+  <circle id="head" cx="0" cy="-100.86" r="10" fill="#8d5a3b"/>
+  <g id="hair" fill="rgba(20,14,10,0.85)"><path d="M-10 -102.46 A10 10 0 0 1 10 -102.46 Z"/></g>
+</g><text y="26" fill="#cfd6e4" font-family="Arial, sans-serif" font-size="13" text-anchor="middle">step</text></g>
+<g transform="translate(375 865)"><g stroke-linecap="round" stroke-linejoin="round">
+  <g id="legs" fill="none" stroke="#8d5a3b" stroke-width="8.8"><path d="M-6 -43.8 L-8.13 -27.9 L-10.26 -3"/><path d="M6 -43.8 L8.13 -27.9 L10.26 -3"/></g>
+  <g id="shoes" fill="#f5f5f5"><ellipse cx="-10.26" cy="-2.4" rx="6.8" ry="4"/><ellipse cx="10.26" cy="-2.4" rx="6.8" ry="4"/></g>
+  <rect id="shorts" x="-13.2" y="-59.8" width="26.4" height="25" rx="4" fill="rgb(25,89,188)"/>
+  <g id="arms" fill="none" stroke="#8d5a3b" stroke-width="7.2"><path d="M-16 -93.1 L-35 -88.1 L-46 -83.1"/><path d="M16 -93.1 L35 -88.1 L46 -83.1"/></g>
+  <path id="jersey" d="M-17 -98.1 L17 -98.1 L13.2 -55.8 L-13.2 -55.8 Z" fill="#1f6feb" stroke="#ffd23f" stroke-width="2.4"/>
+  <text id="number" x="0" y="-74.95" fill="#ffd23f" font-family="Arial, sans-serif" font-weight="bold" font-size="25" text-anchor="middle" dominant-baseline="central">3</text>
+  <circle id="head" cx="0" cy="-110.7" r="10" fill="#8d5a3b"/>
+  <g id="hair" fill="rgba(20,14,10,0.85)"><path d="M-9.51 -117.39 A10 10 0 0 1 9.51 -117.39 Z"/></g>
+  <g id="eyes" fill="#1a120c"><circle cx="-3.4" cy="-111.1" r="1.4"/><circle cx="3.4" cy="-111.1" r="1.4"/></g>
+</g><text y="26" fill="#cfd6e4" font-family="Arial, sans-serif" font-size="13" text-anchor="middle">spin_front</text></g>
+<g transform="translate(525 865)"><g stroke-linecap="round" stroke-linejoin="round">
+  <g id="legs" fill="none" stroke="#8d5a3b" stroke-width="8.8"><path d="M-6 -43.8 L-8.13 -27.9 L-10.26 -3"/><path d="M6 -43.8 L8.13 -27.9 L10.26 -3"/></g>
+  <g id="shoes" fill="#f5f5f5"><ellipse cx="-10.26" cy="-2.4" rx="6.8" ry="4"/><ellipse cx="10.26" cy="-2.4" rx="6.8" ry="4"/></g>
+  <rect id="shorts" x="-13.2" y="-59.8" width="26.4" height="25" rx="4" fill="rgb(25,89,188)"/>
+  <g id="arms" fill="none" stroke="#8d5a3b" stroke-width="7.2"><path d="M-16 -93.1 L-35 -88.1 L-46 -83.1"/><path d="M16 -93.1 L35 -88.1 L46 -83.1"/></g>
+  <path id="jersey" d="M-17 -98.1 L17 -98.1 L13.2 -55.8 L-13.2 -55.8 Z" fill="#1f6feb" stroke="#ffd23f" stroke-width="2.4"/>
+  <text id="number" x="0" y="-74.95" fill="#ffd23f" font-family="Arial, sans-serif" font-weight="bold" font-size="25" text-anchor="middle" dominant-baseline="central">3</text>
+  <circle id="head" cx="0" cy="-110.7" r="10" fill="#8d5a3b"/>
+  <g id="hair" fill="rgba(20,14,10,0.85)"><path d="M-10 -112.3 A10 10 0 0 1 10 -112.3 Z"/></g>
+</g><text y="26" fill="#cfd6e4" font-family="Arial, sans-serif" font-size="13" text-anchor="middle">spin_back</text></g>
+<g transform="translate(675 865)"><g stroke-linecap="round" stroke-linejoin="round" transform="rotate(-11.46)">
+  <g id="legs" fill="none" stroke="#8d5a3b" stroke-width="8.8"><path d="M-6 -50 L-6.8 -33 L-7.6 -7"/><path d="M6 -50 L6.8 -37 L7.6 -15"/></g>
+  <g id="shoes" fill="#f5f5f5"><ellipse cx="-7.6" cy="-6.4" rx="6.8" ry="4"/><ellipse cx="7.6" cy="-14.4" rx="6.8" ry="4"/></g>
+  <rect id="shorts" x="-13.2" y="-66" width="26.4" height="25" rx="4" fill="rgb(25,89,188)"/>
+  <g id="arms" fill="none" stroke="#8d5a3b" stroke-width="7.2"><path d="M-16 -104 L-34 -103 L-44 -102"/><path d="M16 -104 L17 -133.5 L10 -163"/></g>
+  <path id="jersey" d="M-17 -109 L17 -109 L13.2 -62 L-13.2 -62 Z" fill="#1f6feb" stroke="#ffd23f" stroke-width="2.4"/>
+  <text id="number" x="0" y="-83.5" fill="#ffd23f" font-family="Arial, sans-serif" font-weight="bold" font-size="25" text-anchor="middle" dominant-baseline="central">3</text>
+  <circle id="head" cx="0" cy="-123" r="10" fill="#8d5a3b"/>
+  <g id="hair" fill="rgba(20,14,10,0.85)"><path d="M-10 -124.6 A10 10 0 0 1 10 -124.6 Z"/></g>
+</g><text y="26" fill="#cfd6e4" font-family="Arial, sans-serif" font-size="13" text-anchor="middle">hook</text></g>
+<g transform="translate(825 865)"><g stroke-linecap="round" stroke-linejoin="round" transform="rotate(-17.19)">
+  <g id="legs" fill="none" stroke="#8d5a3b" stroke-width="8.8"><path d="M-6 -50 L-6.8 -33 L-7.6 -7"/><path d="M6 -50 L6.8 -37 L7.6 -15"/></g>
+  <g id="shoes" fill="#f5f5f5"><ellipse cx="-7.6" cy="-6.4" rx="6.8" ry="4"/><ellipse cx="7.6" cy="-14.4" rx="6.8" ry="4"/></g>
+  <rect id="shorts" x="-13.2" y="-66" width="26.4" height="25" rx="4" fill="rgb(25,89,188)"/>
+  <g id="arms" fill="none" stroke="#8d5a3b" stroke-width="7.2"><path d="M-16 -104 L-16.5 -125.5 L-9 -147"/><path d="M16 -104 L16.5 -125.5 L9 -147"/></g>
+  <path id="jersey" d="M-17 -109 L17 -109 L13.2 -62 L-13.2 -62 Z" fill="#1f6feb" stroke="#ffd23f" stroke-width="2.4"/>
+  <text id="number" x="0" y="-83.5" fill="#ffd23f" font-family="Arial, sans-serif" font-weight="bold" font-size="25" text-anchor="middle" dominant-baseline="central">3</text>
+  <circle id="head" cx="0" cy="-123" r="10" fill="#8d5a3b"/>
+  <g id="hair" fill="rgba(20,14,10,0.85)"><path d="M-10 -124.6 A10 10 0 0 1 10 -124.6 Z"/></g>
+</g><text y="26" fill="#cfd6e4" font-family="Arial, sans-serif" font-size="13" text-anchor="middle">fade</text></g>
+</svg>

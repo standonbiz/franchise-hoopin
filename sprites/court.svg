@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="1272" viewBox="0 0 720 1272">
+<!-- Hardwood Rush court, top-down, 12 px per foot. Home basket at the top. Paint and center
+     circle use the home team's colors (Harbor City Comets). Groups: floor, paint, lines. -->
+<g id="floor">
+<rect x="0" y="0" width="720" height="1272" fill="#2a3b57"/>
+<rect x="60" y="72" width="600" height="1128" fill="#d9a15c"/>
+<rect x="60" y="72" width="30" height="1128" fill="rgba(120,70,20,0.10)"/>
+<rect x="120" y="72" width="30" height="1128" fill="rgba(120,70,20,0.10)"/>
+<rect x="180" y="72" width="30" height="1128" fill="rgba(120,70,20,0.10)"/>
+<rect x="240" y="72" width="30" height="1128" fill="rgba(120,70,20,0.10)"/>
+<rect x="300" y="72" width="30" height="1128" fill="rgba(120,70,20,0.10)"/>
+<rect x="360" y="72" width="30" height="1128" fill="rgba(120,70,20,0.10)"/>
+<rect x="420" y="72" width="30" height="1128" fill="rgba(120,70,20,0.10)"/>
+<rect x="480" y="72" width="30" height="1128" fill="rgba(120,70,20,0.10)"/>
+<rect x="540" y="72" width="30" height="1128" fill="rgba(120,70,20,0.10)"/>
+<rect x="600" y="72" width="30" height="1128" fill="rgba(120,70,20,0.10)"/>
+</g>
+<g id="paint">
+<rect x="264" y="972" width="192" height="228" fill="rgb(29,105,223)"/>
+<rect x="264" y="72" width="192" height="228" fill="rgb(29,105,223)"/>
+<circle cx="360" cy="636" r="72" fill="#ffd23f"/>
+<circle cx="360" cy="636" r="26.4" fill="rgb(29,105,223)"/>
+</g>
+<g id="lines">
+<rect x="60" y="72" width="600" height="1128" fill="none" stroke="rgba(255,255,255,0.92)" stroke-width="2.4"/>
+<line x1="60" y1="636" x2="660" y2="636" stroke="rgba(255,255,255,0.92)" stroke-width="2.4"/>
+<circle cx="360" cy="636" r="72" fill="none" stroke="rgba(255,255,255,0.92)" stroke-width="2.4"/>
+<path d="M264 1200 L264 972 L456 972 L456 1200" fill="none" stroke="rgba(255,255,255,0.92)" stroke-width="2.4"/>
+<circle cx="360" cy="972" r="72" fill="none" stroke="rgba(255,255,255,0.92)" stroke-width="2.4"/>
+<path d="M96 1200 L96 1029.63 A285 285 0 0 1 624 1029.63 L624 1200" fill="none" stroke="rgba(255,255,255,0.92)" stroke-width="2.4"/>
+<path d="M264 72 L264 300 L456 300 L456 72" fill="none" stroke="rgba(255,255,255,0.92)" stroke-width="2.4"/>
+<circle cx="360" cy="300" r="72" fill="none" stroke="rgba(255,255,255,0.92)" stroke-width="2.4"/>
+<path d="M96 72 L96 242.37 A285 285 0 0 0 624 242.37 L624 72" fill="none" stroke="rgba(255,255,255,0.92)" stroke-width="2.4"/>
+</g>
+</svg>
