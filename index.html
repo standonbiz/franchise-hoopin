@@ -2,29 +2,86 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no, viewport-fit=cover">
-<title>Franchise Hoopin</title>
-<style>
-  html, body { margin: 0; height: 100%; background: #0b0d12; overflow: hidden; touch-action: none; }
-  body { display: flex; align-items: center; justify-content: center; }
-  canvas { width: min(100vw, calc(100vh * 16 / 9)); height: min(100vh, calc(100vw * 9 / 16)); display: block; background: #000; }
-</style>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Franchise Hoopin — Free 5-on-5 Arcade Basketball in Your Browser</title>
+<meta name="description" content="Franchise Hoopin is a free 5-on-5 arcade basketball game you play in your browser on a computer or phone. Exhibition, tournament and full season modes with a draft, training and playoffs.">
+<link rel="stylesheet" href="site.css">
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-5942625276961953"
      crossorigin="anonymous"></script>
 </head>
 <body>
-<canvas id="game" width="960" height="540"></canvas>
-<script src="config.js"></script>
-<script src="teams.js"></script>
-<script src="ratings.js"></script>
-<script src="hairpics.js"></script>
-<script src="hair.js"></script>
-<script src="face.js"></script>
-<script src="ink.js"></script>
-<script src="sound.js"></script>
-<script src="plays.js"></script>
-<script src="names.js"></script>
-<script src="game.js"></script>
-<script src="touch.js"></script>
+<header class="top">
+  <a class="brand" href="index.html"><span>FRANCHISE</span> HOOPIN</a>
+  <nav><a href="index.html" class="on">Home</a><a href="how-to-play.html">How to Play</a><a href="season-guide.html">Season Guide</a><a href="teams.html">Teams</a><a href="about.html">About</a></nav>
+  <a class="play-btn small" href="play.html">PLAY ▶</a>
+</header>
+<main>
+
+<section class="hero">
+  <div class="hero-text">
+    <p class="kicker">FREE · NO DOWNLOAD · PC &amp; PHONE</p>
+    <h1>5-on-5 arcade basketball, built for the browser.</h1>
+    <p>Franchise Hoopin is an original basketball game with fast full-court action, timing-based shooting,
+    dribble moves, post play and alley-oops. Pick one of 32 made-up teams, play a quick exhibition, run a
+    16-team tournament, or draft your own starting five and take them through a full season and the playoffs.</p>
+    <a class="play-btn" href="play.html">PLAY NOW ▶</a>
+    <p class="note">Works with a keyboard or on-screen touch controls. On a phone, turn it sideways.</p>
+  </div>
+  <img class="hero-logo" src="sprites/logos/phn.png" alt="Team badge from Franchise Hoopin" onerror="this.remove()">
+</section>
+
+<section>
+  <h2>Three ways to play</h2>
+  <div class="cards">
+    <article class="card"><h3>Exhibition</h3><p>Pick a home team and an away team, choose which side you control, set the quarter length and
+    difficulty, and tip off. Games are played on the home team's own court. A full game with short quarters takes about ten minutes, which makes it the quickest way to learn the controls.</p></article>
+    <article class="card"><h3>Tournament</h3><p>Sixteen teams enter: the eight best teams in each conference by starting-five rating, and your team is
+    always in. Seeds go 1 v 8, 4 v 5, 3 v 6 and 2 v 7. It is single elimination over four rounds, and the better seed hosts.
+    Win four straight games to lift the trophy.</p></article>
+    <article class="card"><h3>Season</h3><p>Draft a brand-new starting five from 30 prospects while staying under a $120 salary cap, then play or
+    simulate a 31-game schedule. The top 16 teams make best-of-three playoffs. Your players earn training points after
+    every game, and the whole league improves as the year goes on.</p></article>
+  </div>
+</section>
+
+<section>
+  <h2>What makes it play well</h2>
+  <ul class="ticks">
+    <li><b>Shot meter with a real green window.</b> Hold shoot and release at the top. The green box grows with the shooter's rating and shrinks when a defender closes out, so open shots from good shooters fall and contested heaves don't.</li>
+    <li><b>17 ratings per player.</b> Shooting, defense, playmaking, inside scoring, rebounding and athleticism all change how a player moves and finishes, so every team feels different.</li>
+    <li><b>Dribble moves and reads.</b> Crossovers, spins and step-backs work against slow defenders, but repeating the same move lets a smart defender sit on it and pick your pocket.</li>
+    <li><b>Post play, picks and lobs.</b> Back down a smaller defender, call for a screen, or throw an alley-oop when the tag appears.</li>
+    <li><b>Fatigue and stamina.</b> Every player has their own turbo bar. Run a star into the ground and their shots, handles and green window all suffer until they rest.</li>
+    <li><b>Game grades.</b> Each player gets a live grade from A+ to F for points, assists, rebounds, stops and mistakes, shown after every quarter on the stats screen.</li>
+    <li><b>A CPU that fights back.</b> Get 10 or more points up on the computer and it locks in, with better shot selection, tighter defense and more steals, until you cut the lead back under 10.</li>
+  </ul>
+</section>
+
+<section>
+  <h2>Quick start</h2>
+  <ol class="steps">
+    <li>Press <b>Play Now</b>. Wait for the title screen, then press Enter or tap the screen.</li>
+    <li>Choose <b>Exhibition</b>, pick two teams and the side you want to control.</li>
+    <li>Move with <b>WASD</b> or the arrow keys, sprint with <b>Shift</b>, shoot with <b>Space</b>, pass with <b>K</b>.</li>
+    <li>On defense, the same keys jump to block, switch players and go for steals.</li>
+  </ol>
+  <p>The full key list, phone controls and strategy tips are on the <a href="how-to-play.html">How to Play</a> page.
+  If you want to run a franchise, read the <a href="season-guide.html">Season Guide</a> first.</p>
+</section>
+
+<section>
+  <h2>Frequently asked questions</h2>
+  <details><summary>Is Franchise Hoopin free?</summary><p>Yes. The game is free to play in any modern browser. There is nothing to install and no account to create.</p></details>
+  <details><summary>Does it work on phones and tablets?</summary><p>Yes. On a touch screen, on-screen buttons appear automatically. Turn your phone sideways. A movement stick shows up wherever your left thumb touches, and the right side has shoot, pass, steal and move buttons.</p></details>
+  <details><summary>Are these real teams or players?</summary><p>No. Every team, player, logo and court in the game is original and made up. It isn't connected to any real league.</p></details>
+  <details><summary>Does my season save?</summary><p>Yes. Your season is saved in your browser's local storage after every change. Open the game on the same device and browser and choose Continue under Season. Clearing your browser data erases the save.</p></details>
+  <details><summary>Can I play with a controller or a friend?</summary><p>The game is built around keyboard and touch controls for a single player against the computer.</p></details>
+</section>
+
+</main>
+<footer>
+  <p><a href="index.html">Home</a> · <a href="how-to-play.html">How to Play</a> · <a href="season-guide.html">Season Guide</a> · <a href="teams.html">Teams</a> · <a href="about.html">About &amp; Contact</a> · <a href="privacy.html">Privacy Policy</a></p>
+  <p>© 2026 Franchise Hoopin. An original arcade basketball game. All teams and players are made up.</p>
+</footer>
 </body>
 </html>
