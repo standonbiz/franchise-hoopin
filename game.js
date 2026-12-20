@@ -7273,6 +7273,18 @@ function teamTotals(t) {
   return { gp, ppg: per(R.pf), opp: per(R.pa), diff: per(R.pf - R.pa), rpg: per(sum('reb')), apg: per(sum('ast')), spg: per(sum('stl')), bpg: per(sum('blk')),
     fg: sum('fga') ? sum('fgm') / sum('fga') * 100 : 0, tp: per(sum('tpm')) };
 }
+// a team's league rank on offense and defense: by points scored / allowed once games are played, before that by the roster's ratings
+function teamOffDefRanks(t) {
+  const n = C.teams.length, ids = [...Array(n).keys()], tt = ids.map(teamTotals);
+  const rank = (v, i, hi) => 1 + v.filter(y => (hi ? y > v[i] + 1e-9 : y < v[i] - 1e-9)).length;
+  if (tt[t].gp > 0) {
+    const off = tt.map(x => (x.gp ? x.ppg : -1)), def = tt.map(x => (x.gp ? x.opp : 999));
+    return { off: rank(off, t, true), def: rank(def, t, false), n, by: 'POINTS SCORED / ALLOWED' };
+  }
+  const G = RATINGS.group, avg = (tm, f) => { const ps = tm.players.slice(0, 5); return ps.reduce((a, pd, i) => a + f(pd, i), 0) / ps.length; };
+  const off = C.teams.map(tm => avg(tm, pd => G(pd, 0) * 0.45 + G(pd, 3) * 0.35 + G(pd, 2) * 0.2)), def = C.teams.map(tm => avg(tm, pd => G(pd, 1)));
+  return { off: rank(off, t, true), def: rank(def, t, true), n, by: 'PLAYER RATINGS' };
+}
 const TEAM_COLS = [['PPG', 'ppg'], ['OPP', 'opp'], ['DIFF', 'diff'], ['RPG', 'rpg'], ['APG', 'apg'], ['SPG', 'spg'], ['BPG', 'bpg'], ['FG%', 'fg'], ['3PM', 'tp']];
 function updateHub(dt) {
   const S = season; PR.sT += dt;
@@ -7633,6 +7645,16 @@ function drawTeamView() {
   const R = S.rec[t], strk = R.strk ? (R.strk > 0 ? 'W' : 'L') + Math.abs(R.strk) : '—';
   ctx.fillText(`${recStr(t)}  ·  #${st.indexOf(t) + 1} in the league  ·  streak ${strk}  ·  payroll ${money(payroll(t))}`, 140, 120);
   formOf(t).forEach((r, k) => { const fx = 152 + k * 22; ctx.fillStyle = r === 'W' ? '#3ddc84' : '#ff5a4a'; ctx.beginPath(); ctx.arc(fx, 142, 8, 0, 7); ctx.fill(); ctx.fillStyle = '#0d0400'; ctx.font = 'bold 9px Arial'; ctx.textAlign = 'center'; ctx.fillText(r, fx, 142.5); ctx.textAlign = 'left'; });
+  // where the team ranks in the league on offense and defense
+  const rk = teamOffDefRanks(t);
+  [['OFFENSE', rk.off], ['DEFENSE', rk.def]].forEach(([l, r], k) => {
+    const x = 560 + k * 160, c = r === 1 ? '#3ddc84' : r <= 3 ? '#ffd23a' : r <= rk.n / 2 ? '#ffffff' : '#ff9a7a';
+    ctx.fillStyle = 'rgba(255,255,255,.09)'; ctx.beginPath(); ctx.roundRect(x, 66, 150, 34, 8); ctx.fill();
+    ctx.strokeStyle = c; ctx.lineWidth = 1.5; ctx.stroke();
+    ctx.textAlign = 'left'; ctx.fillStyle = '#9aa4b2'; ctx.font = 'bold 10px Arial'; ctx.fillText(l, x + 10, 83);
+    heavy(ordinal(r), x + 140, 83, 17, r <= 3 ? ['#fff3a0', c] : [c, c], { align: 'right', edgeW: 3, shadow: false });
+  });
+  ctx.textAlign = 'left'; ctx.fillStyle = '#7d8794'; ctx.font = 'bold 8px Arial'; ctx.fillText('LEAGUE RANK BY ' + rk.by, 560, 106);
   // the team's numbers, in tiles
   [['PPG', tt.ppg], ['OPP', tt.opp], ['RPG', tt.rpg], ['APG', tt.apg], ['SPG', tt.spg], ['BPG', tt.bpg], ['FG%', tt.fg]].forEach(([l, v], k) => {
     const x = 560 + k * 52;
@@ -9632,6 +9654,7 @@ function updateSeasonChamp(dt) { PR.ct += dt; if (PR.ct > 1 && (confirmKey() || 
 function drawSeasonChamp() {
   const S = season, P = S.po, ci = P.champ, ch = C.teams[ci], mine = ci === S.me, t = PR.ct || 0, now = performance.now() / 1000;
   const col = kit(ch, mine ? S.myJ : 0), five = ch.players;
+  tapZone(0, 0, W, H, tapKey('Enter'));
   const mi = P.fmvp && teamOfKey(P.fmvp) === ci ? Number(P.fmvp.split(':')[1]) : five.reduce((a, pd, i) => (RATINGS.ovr(pd, i) > RATINGS.ovr(five[a], a) ? i : a), 0);
   arenaBackdrop(t);
   // spotlight on the middle, team-colored glow behind

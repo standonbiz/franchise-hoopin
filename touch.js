@@ -153,7 +153,7 @@
     const menu = !(window.HR && HR.mode === 'game' && !HR.paused);
     root.classList.toggle('pz', !!(window.HR && ((HR.mode === 'game' && HR.paused) || HR.mode === 'drill'))); // paused: the whole screen is tappable
     root.classList.toggle('draft', !!(window.HR && ['sdraft', 'setup', 'stats', 'over'].includes(HR.mode))); // all taps here: only BACK
-    root.classList.toggle('tapui', !!(window.HR && ['title', 'main', 'select', 'side'].includes(HR.mode))); // these screens: tap the screen itself
+    root.classList.toggle('tapui', !!(window.HR && ['title', 'main', 'select', 'side', 'season', 'sawards', 'schamp'].includes(HR.mode))); // these screens: tap the screen itself (the season hub has its own SAVE & QUIT / ◀ HOME tile)
     if (root.classList.contains('menu') !== menu) { root.classList.toggle('menu', menu); shootBtn.textContent = menu ? 'OK' : 'SHOOT'; }
     const gm = !menu && HR.game, def = !!gm && gm.offense === 1;
     if (root.classList.contains('def') !== def) {
