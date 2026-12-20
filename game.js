@@ -8004,13 +8004,21 @@ function drawSchedule() {
     ctx.save(); if (d !== P.d) ctx.globalAlpha = 0.45; drawScheduleDay(d, cx, d === P.d); ctx.restore();
   }
   ctx.restore();
-  // arrows to the next and previous days
-  ctx.fillStyle = '#ffd23a';
-  if (P.d > 0) { ctx.beginPath(); ctx.moveTo(130, 305); ctx.lineTo(142, 293); ctx.lineTo(142, 317); ctx.fill(); }
-  if (P.d < n - 1) { ctx.beginPath(); ctx.moveTo(830, 305); ctx.lineTo(818, 293); ctx.lineTo(818, 317); ctx.fill(); }
-  if (P.box) drawBoxScore(P.d, P.sel);
+  // tap a game: a finished one opens its box score
+  if (!P.box) {
+    const day = S.sched[P.d], half = Math.ceil(day.length / 2), x0 = W / 2 - 330;
+    day.forEach((pr, k) => {
+      const c = k < half ? 0 : 1, row = k % half;
+      tapZone(x0 + 14 + c * 322, 142 + row * 46, 310, 42, () => { P.sel = k; SFX.menu(); if (resultOf(P.d, k)) { P.box = true; P.boxAt = PR.sT; } });
+    });
+  }
+  // arrows to the next and previous days (tappable)
+  const goDay = dd => () => { if (P.box || P.d + dd < 0 || P.d + dd >= n) return; P.d += dd; SFX.menu(); const mine = S.sched[P.d].findIndex(p => p.includes(S.me)); if (mine >= 0) P.sel = mine; };
+  if (P.d > 0) hubTile('◀', 84, 270, 58, 70, false, goDay(-1), 22);
+  if (P.d < n - 1) hubTile('▶', 818, 270, 58, 70, false, goDay(1), 22);
+  if (P.box) { drawBoxScore(P.d, P.sel); tapZone(0, 0, W, H, () => { P.box = false; SFX.menu(); }); }
   const res = resultOf(P.d, P.sel);
-  hubFooter(P.box ? 'Enter / Esc — close the box score' : `←→ game day   ↑↓ game   ${res ? 'Enter — box score   ' : ''}Esc — back`);
+  hubFooter(P.box ? 'Tap, Enter or Esc — close the box score' : `Tap ◀ ▶ or ←→ — game day   tap a game or ↑↓ Enter — box score   Esc — back`);
 }
 function drawBoxScore(d, k) {
   const S = season, res = resultOf(d, k); if (!res) return;
